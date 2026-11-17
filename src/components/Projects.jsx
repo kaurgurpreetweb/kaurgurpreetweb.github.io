@@ -111,7 +111,7 @@ export default function Projects() {
       tech: ['HTML5', 'CSS3', 'JavaScript', 'Tailwind CSS', 'Vite', 'React', 'Node.js', 'Express.js', 'REST API', 'Resend'],
       category: 'Web Development | Frontend Development | Full-Stack Integration',
       liveLink: 'https://kaurgurpreetweb.github.io/',
-      githubLink: '#',
+      githubLink: 'https://github.com/kaurgurpreetweb',
     },
   
   ];
