@@ -8,7 +8,7 @@ export default function Navbar() {
     { name: 'Skills', href: '#skills' },
     { name: 'Projects', href: '#projects' },
     { name: 'Contact', href: '#contact' },
-  ];
+    { name: 'Resume', href: '/resume/resume.pdf', isResume: true },  ];
 
   return (
     <header className="fixed top-0 left-0 w-full bg-slate-950/80 backdrop-blur-md z-50 border-b border-slate-800">
@@ -22,12 +22,19 @@ export default function Navbar() {
         <nav className="hidden md:flex items-center space-x-8">
           {navLinks.map((link) => (
             <a
-              key={link.name}
-              href={link.href}
-              className="text-slate-300 hover:text-cyan-400 transition-colors text-sm font-medium"
-            >
-              {link.name}
-            </a>
+                key={link.name}
+                href={link.href}
+                className={`nav-link ${
+                  link.name === 'Resume' ? 'bg-cyan-500 hover:bg-cyan-600 text-slate-950 font-semibold px-6 py-3 rounded-lg transition-all shadow-lg shadow-cyan-500/20' : ''
+                }`}
+                target={link.name === 'Resume' ? '_blank' : undefined}
+                rel={link.name === 'Resume' ? 'noopener noreferrer' : undefined}
+              >
+                {link.name}
+                {link.name === 'Resume' && (
+                  <span aria-hidden="true">↗︎</span>
+                )}
+              </a>
           ))}
         </nav>
 

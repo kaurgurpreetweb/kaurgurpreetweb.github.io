@@ -67,7 +67,7 @@ const handleSubmit = async (e) => {
           ) : (
             <form onSubmit={handleSubmit} className="space-y-6">
               <div className="space-y-2">
-                <label className="text-slate-300 text-sm font-medium block">Your Name</label>
+                <label className="text-slate-300 text-sm font-medium block">Your Name<span className="text-red-400 text-sm">*</span></label>
                 <input
                   type="text"
                   required
@@ -79,7 +79,7 @@ const handleSubmit = async (e) => {
               </div>
 
               <div className="space-y-2">
-                <label className="text-slate-300 text-sm font-medium block">Your Email</label>
+                <label className="text-slate-300 text-sm font-medium block">Your Email<span className="text-red-400 text-sm">*</span></label>
                 <input
                   type="email"
                   required
@@ -91,7 +91,7 @@ const handleSubmit = async (e) => {
               </div>
 
               <div className="space-y-2">
-                <label className="text-slate-300 text-sm font-medium block">Your Message</label>
+                <label className="text-slate-300 text-sm font-medium block">Your Message<span className="text-red-400 text-sm">*</span></label>
                 <textarea
                   required
                   rows={4}
